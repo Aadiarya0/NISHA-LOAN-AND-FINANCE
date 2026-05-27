@@ -1,0 +1,6 @@
+{
+  "name": "NISHA ENTERPRISES",
+  "description": "Smart EMI & Loan Management Solution for electronics, featuring real-time calculators, custom dashboards, AI insights, and multiple loan support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
